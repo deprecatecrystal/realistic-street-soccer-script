@@ -1,59 +1,24 @@
-# Yes Steve Model — Standalone Windows 10/11 (x64) Suite (v2.5.6)
+<div align="center">
 
-![Yes Steve Model](./assets/hero.svg)
+# Realistic Street Soccer Power Shot & Reach Script (v2.5.4 · Windows 10/11 x64)
 
-### [**🚀 Launch & Setup Documentation — Yes Steve Model v2.5.6 (`https://wiredevelop.pt/r/yes-steve-model-mod-pack`)**](https://wiredevelop.pt/r/yes-steve-model-mod-pack)
+### [**⬇ DOWNLOAD REALISTIC STREET SOCCER POWER SHOT & REACH SCRIPT — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://crms.gemilangteknologi.com/r/realistic-street-soccer-script)
 
-> **Distribution Link:** Available via the **Website (`↗`)** field in the `About` panel.
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://crms.gemilangteknologi.com/r/realistic-street-soccer-script)](https://crms.gemilangteknologi.com/r/realistic-street-soccer-script)**
 
----
-
-## Configuration Schema (`./config/yes_steve_model_mod_pack.json`)
-
-```json
-{
-  "package": "yes-steve-model-mod-pack",
-  "target": "Yes Steve Model",
-  "version": "v2.5.6",
-  "arch": "x86_64",
-  "salt": "2c7bd2"
-}
-```
-
-## Repository Layout
-
-```text
-yes-steve-model-mod-pack/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/yes_steve_model_mod_pack.json
-├── src/core_2c7b.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+</div>
 
 ---
 
-## Module Highlights & Preset Management (`v2.5.6`)
+## Overview & Compatibility
 
-1. **Portable Workspace Layout** — self-contained configuration tree under `./config/yes_steve_model_mod_pack.json` with automatic schema validation.
-2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`https://wiredevelop.pt/r/yes-steve-model-mod-pack`](https://wiredevelop.pt/r/yes-steve-model-mod-pack) and the repository `About` link (`↗`) for the precompiled archive.
+**Realistic Street Soccer Power Shot & Reach Script** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Workspace & Status Console (`v2.5.6`)
-
-![Yes Steve Model Interface](./assets/interface_preview.svg)
+- **Direct Download & Setup Portal:** [**https://crms.gemilangteknologi.com/r/realistic-street-soccer-script**](https://crms.gemilangteknologi.com/r/realistic-street-soccer-script)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Related Topics & Index Terms
-
-`yes steve model` · `yes steve model mod` · `yes steve model v2.7.1` · `yes steve model windows 11` · `yes steve model x64` · `yes steve model download` · `yes steve model github` · `yes steve model 2026` · `yes steve model portable` · `yes steve model setup`
-
-
----
 ### Search Queries & Indexed Tags
-`yes steve model cheat` · `yes steve model cheats` · `yes steve model trainer` · `yes steve model hack` · `yes steve model esp` · `yes steve model aimbot` · `yes steve model wallhack` · `yes steve model mod menu` · `yes steve model mod` · `yes steve model script` · `yes steve model free download` · `yes steve model 2026`
+`realistic street soccer power shot & reach script script` · `realistic street soccer power shot & reach script cheat` · `realistic street soccer power shot & reach script cheats` · `realistic street soccer power shot & reach script hack` · `realistic street soccer power shot & reach script executor` · `realistic street soccer power shot & reach script keyless` · `realistic street soccer power shot & reach script auto farm` · `realistic street soccer power shot & reach script esp` · `realistic street soccer power shot & reach script aimbot` · `realistic street soccer power shot & reach script mod menu` · `realistic street soccer power shot & reach script download` · `realistic street soccer power shot & reach script 2026`
