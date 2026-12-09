@@ -2,9 +2,9 @@
 
 # Realistic Street Soccer Power Shot & Reach Script (v2.5.4 · Windows 10/11 x64)
 
-### [**⬇ DOWNLOAD REALISTIC STREET SOCCER POWER SHOT & REACH SCRIPT — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://dleading.com/r/realistic-street-soccer-script)
+### [**⬇ DOWNLOAD REALISTIC STREET SOCCER POWER SHOT & REACH SCRIPT — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://ayamgroupe.com/r/realistic-street-soccer-script)
 
-**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://dleading.com/r/realistic-street-soccer-script)](https://dleading.com/r/realistic-street-soccer-script)**
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://ayamgroupe.com/r/realistic-street-soccer-script)](https://ayamgroupe.com/r/realistic-street-soccer-script)**
 
 </div>
 
@@ -14,7 +14,7 @@
 
 **Realistic Street Soccer Power Shot & Reach Script** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
-- **Direct Download & Setup Portal:** [**https://dleading.com/r/realistic-street-soccer-script**](https://dleading.com/r/realistic-street-soccer-script)
+- **Direct Download & Setup Portal:** [**https://ayamgroupe.com/r/realistic-street-soccer-script**](https://ayamgroupe.com/r/realistic-street-soccer-script)
 - **Version:** `v2.5.4` (x86_64 Verified Build)
 - **Platform:** Windows 10 / Windows 11 (64-Bit)
 
